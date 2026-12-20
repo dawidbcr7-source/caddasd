@@ -1,0 +1,7 @@
+{
+ "schemaVersion": 1, "id": "zyron", "version": "${version}", "name": "ZYRON CLIENT",
+ "description": "Premium client-side HUD, visual customization and training toolkit with a dark purple ClickGUI, draggable HUD editor and JSON profiles.",
+ "authors": ["ZYRON Team"], "license": "MIT", "environment": "client",
+ "entrypoints": { "client": ["dev.zyron.client.ZyronClient"] },
+ "depends": { "fabricloader": ">=0.20.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
